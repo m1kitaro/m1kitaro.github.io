@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mikitaro Oka</title>
+<meta name="description" content="Mikitaro Oka — Portfolio" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #fafaf7;
+    --text: #1a1a1a;
+    --text-dim: #6b6b6b;
+    --text-faint: #a0a0a0;
+    --rule: #e5e5e0;
+    --link: #1a1a1a;
+    --link-hover: #c9322a;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131313;
+      --text: #e8e8e4;
+      --text-dim: #9a9a94;
+      --text-faint: #5a5a55;
+      --rule: #262624;
+      --link: #e8e8e4;
+      --link-hover: #ff8a82;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .container {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 96px 24px 120px;
+  }
+
+  header {
+    margin-bottom: 64px;
+  }
+
+  h1 {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    color: var(--text-dim);
+    font-size: 15px;
+  }
+
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-dim);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 6px 0;
+    color: var(--text);
+  }
+
+  .meta {
+    color: var(--text-faint);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+  a:hover {
+    color: var(--link-hover);
+    text-decoration-color: var(--link-hover);
+  }
+
+  .talk-title {
+    display: block;
+  }
+
+  .talk-venue {
+    color: var(--text-dim);
+    font-size: 14px;
+    margin-top: 2px;
+  }
+
+  .talk-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 10px 0;
+  }
+  .talk-item .meta { font-size: 12px; }
+
+  footer {
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+    color: var(--text-faint);
+  }
+
+  @media (max-width: 520px) {
+    .container { padding: 64px 20px 80px; }
+    li { flex-wrap: wrap; gap: 4px; }
+    .meta { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Mikitaro Oka</h1>
+      <p class="subtitle">Engineer · Agile Practitioner</p>
+    </header>
+
+    <section>
+      <h2>Work Experience</h2>
+      <ul>
+        <li><span>System Integrator</span><span class="meta">2012.04 – 2020.02</span></li>
+        <li><span>Financial Securities Company</span><span class="meta">2020.03 –</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Speaking</h2>
+      <ul>
+        <li class="talk-item">
+          <a class="talk-title" href="https://2025.agilejapan.jp/" target="_blank" rel="noopener">金融会社でのアジャイル導入の挑戦</a>
+          <span class="talk-venue">Agile Japan 2025</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li><span>ITパスポート</span><span class="meta">2011</span></li>
+        <li><span>ITIL Foundation</span><span class="meta">2015</span></li>
+        <li><span>認定スクラムマスター</span><span class="meta">2018</span></li>
+        <li><span>Oracle認定Javaプログラマ Silver SE 8</span><span class="meta">2019</span></li>
+        <li><span>認定スクラムプロダクトオーナー</span><span class="meta">2019</span></li>
+        <li><span><a href="https://www.scaledagile.com/certification-and-exam-information-sa/" target="_blank" rel="noopener">SAFe® 4 Agilist</a></span><span class="meta">2019</span></li>
+        <li><span>AWS Certified Solutions Architect – Associate</span><span class="meta">2021</span></li>
+        <li><span><a href="https://www.ntaa.or.jp/" target="_blank" rel="noopener">認定テクニカルアナリスト</a></span><span class="meta">2023</span></li>
+        <li><span>証券外務員一種</span><span class="meta">2025</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <ul>
+        <li><span>info at mikitaro.net</span><span class="meta">Email</span></li>
+      </ul>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Mikitaro Oka
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
